@@ -5,7 +5,7 @@
 * [Entities](https://github.com/dotbigbang/docs/wiki/Entities)
 * [Game API](https://github.com/dotbigbang/docs/wiki/Game-API)
 * [Math Helper](https://github.com/dotbigbang/docs/wiki/Math-Helper)
-* [Networking](https://github.com/dotbigbang/docs/wiki/Networking-Authentication)
+* [Networking](https://github.com/dotbigbang/docs/wiki/Networking)
 * [Component Types](https://github.com/dotbigbang/docs/wiki/Component-Types-Reference)
 ## Example Scripts
 * [HUD](https://github.com/dotbigbang/docs/wiki/HUD-Example)
