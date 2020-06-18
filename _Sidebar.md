@@ -5,4 +5,4 @@
 * [Networking Auth](https://github.com/dotbigbang/docs/wiki/Networking-Authentication)
 * [Templates](https://github.com/dotbigbang/docs/wiki/Spawning-Templates)
 * [Movement](https://github.com/dotbigbang/docs/wiki/Movement-Example)
-* Triggers
+* [Triggers](https://github.com/dotbigbang/docs/wiki/Trigger-Example)
