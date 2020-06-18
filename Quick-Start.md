@@ -32,4 +32,4 @@ dot big bang comes with built-in editors to create all the things you need for a
 
 > You might have seen that we have a new, simpler editor live on the production dot big bang site. Before release, the key features of the admin game editor will be migrated to the new editor.
 
-### (Next: Engine Overview)[https://github.com/dotbigbang/docs/wiki/Engine-Overview]
+### [Next: Engine Overview](https://github.com/dotbigbang/docs/wiki/Engine-Overview)
