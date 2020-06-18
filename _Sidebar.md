@@ -14,3 +14,4 @@
 * [Templates](https://github.com/dotbigbang/docs/wiki/Spawning-Templates)
 * [Movement](https://github.com/dotbigbang/docs/wiki/Movement-Example)
 * [Triggers](https://github.com/dotbigbang/docs/wiki/Trigger-Example)
+* [Invisible Object](https://github.com/dotbigbang/docs/wiki/Making-an-Object-Invisible)
