@@ -5,11 +5,12 @@
 * [Entities](https://github.com/dotbigbang/docs/wiki/Entities)
 * [Game API](https://github.com/dotbigbang/docs/wiki/Game-API)
 * [Math Helper](https://github.com/dotbigbang/docs/wiki/Math-Helper)
+* [Networking](https://github.com/dotbigbang/docs/wiki/Networking-Authentication)
+* [Component Types](https://github.com/dotbigbang/docs/wiki/Component-Types-Reference)
 ## Example Scripts
 * [HUD](https://github.com/dotbigbang/docs/wiki/HUD-Example)
 * [Events](https://github.com/dotbigbang/docs/wiki/Events-Example)
 * [Input](https://github.com/dotbigbang/docs/wiki/Input-Example)
-* [Networking Auth](https://github.com/dotbigbang/docs/wiki/Networking-Authentication)
 * [Templates](https://github.com/dotbigbang/docs/wiki/Spawning-Templates)
 * [Movement](https://github.com/dotbigbang/docs/wiki/Movement-Example)
 * [Triggers](https://github.com/dotbigbang/docs/wiki/Trigger-Example)
