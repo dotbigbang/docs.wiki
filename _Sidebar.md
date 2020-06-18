@@ -4,7 +4,7 @@
 * [Player Input](https://github.com/dotbigbang/docs/wiki/Player-Input)
 * [Entities](https://github.com/dotbigbang/docs/wiki/Entities)
 * [Game API](https://github.com/dotbigbang/docs/wiki/Game-API)
-***
+* [Math Helper](https://github.com/dotbigbang/docs/wiki/Math-Helper)
 ## Example Scripts
 * [HUD](https://github.com/dotbigbang/docs/wiki/HUD-Example)
 * [Events](https://github.com/dotbigbang/docs/wiki/Events-Example)
