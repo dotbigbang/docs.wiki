@@ -17,7 +17,7 @@ dot big bang comes with built-in editors to create all the things you need for a
 2. Use Chrome, or a Chrome-derived browser (e.g. Chromium, Brave, the new version of Edge). We’ve found that Chrome is the fastest browser with the best development tools. We make efforts to support other browsers, but Chrome dev tools are what we use internally so they’re guaranteed to work.
 
 ## Getting Started
-1. Have a look at the example game that shows how to do many common things in the engine. Click on the pillars and read their scripts by clicking the pencil icon in the script components.
+1. Have a look at the [example game](https://earlyaccess.dotbigbang.com/admin/oldgameeditor/354f578203d746bfa8c484fa934a1205/dbb-quickstart?mp=earlyAccess1) that shows how to do many common things in the engine. Click on the pillars and read their scripts by clicking the pencil icon in the script components.
 
 2. To make a new game, visit earlyaccess.dotbigbang.com/admin/oldgameeditor
 
