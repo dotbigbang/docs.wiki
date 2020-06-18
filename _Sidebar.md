@@ -21,4 +21,4 @@
 * [P2P Net Receiver](https://github.com/dotbigbang/docs/wiki/P2P-Receiver)
 ## External Links
 * [ThreeJS Docs](https://threejs.org/docs/)
-* [DBB TypeDoc](https://docs.dotbigbang.com/)
+* [DBB JSDoc](https://docs.dotbigbang.com/)
