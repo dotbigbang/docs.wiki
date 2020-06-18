@@ -90,3 +90,4 @@ The main resources used in games are:
 > * Sound Effects
 > * Fonts
 Templates allow you to capture the state of an entity (including the state of all its components) and later spawn that entity at runtime. You might have heard this concept referred to as a prefab in other engines. We sometimes use templates to manually place many of the same entity as well.
+### [Next: Scripting Overview](https://github.com/dotbigbang/docs/wiki/Scripting-Overview)
