@@ -1,5 +1,5 @@
 # Example Scripts
-* HUD
+* [HUD](https://github.com/dotbigbang/docs/wiki/HUD-Example)
 * Events
 * Input
 * Networking
