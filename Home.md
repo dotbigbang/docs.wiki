@@ -17,4 +17,4 @@ function tick(deltaTime, unused1, unused2, unused3, gameControls) {
 }
 ```
 
-This is a link to [another page]()
+This is a link to [another page](https://github.com/dotbigbang/docs/wiki/another-page)
