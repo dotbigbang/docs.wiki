@@ -7,6 +7,8 @@
 * [Math Helper](https://github.com/dotbigbang/docs/wiki/Math-Helper)
 * [Networking](https://github.com/dotbigbang/docs/wiki/Networking)
 * [Component Types](https://github.com/dotbigbang/docs/wiki/Component-Types-Reference)
+## Tutorials
+*[Chrome Dev Tools](https://github.com/dotbigbang/docs/wiki/Using-Chrome-Dev-Tools)
 ## Example Scripts
 * [HUD](https://github.com/dotbigbang/docs/wiki/HUD-Example)
 * [Events](https://github.com/dotbigbang/docs/wiki/Events-Example)
