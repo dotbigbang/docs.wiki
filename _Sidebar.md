@@ -1,7 +1,7 @@
 # Example Scripts
 * [HUD](https://github.com/dotbigbang/docs/wiki/HUD-Example)
 * [Events](https://github.com/dotbigbang/docs/wiki/Events-Example)
-* Input
+* [Input](https://github.com/dotbigbang/docs/wiki/Input-Example)
 * Networking
 * Templates
 * Movement
