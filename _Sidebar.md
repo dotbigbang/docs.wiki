@@ -15,3 +15,4 @@
 * [Movement](https://github.com/dotbigbang/docs/wiki/Movement-Example)
 * [Triggers](https://github.com/dotbigbang/docs/wiki/Trigger-Example)
 * [Invisible Object](https://github.com/dotbigbang/docs/wiki/Making-an-Object-Invisible)
+* [Animate on Collision](https://github.com/dotbigbang/docs/wiki/Animate-on-Collision)
