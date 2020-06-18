@@ -2,6 +2,7 @@
 * [Engine Overview](https://github.com/dotbigbang/docs/wiki/Engine-Overview)
 * [Scripting Overview](https://github.com/dotbigbang/docs/wiki/Scripting-Overview)
 * [Player Input](https://github.com/dotbigbang/docs/wiki/Player-Input)
+* [Entities](https://github.com/dotbigbang/docs/wiki/Entities)
 ***
 ## Example Scripts
 * [HUD](https://github.com/dotbigbang/docs/wiki/HUD-Example)
