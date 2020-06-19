@@ -2,7 +2,16 @@
 
 This object is passed into tick and postCollisionTick, and provides the current tick’s input state.
 * High level:
-   * gameControls.attack, gameControls.jump, gameControls.moveForward, etc.
+>     this._keyCodeToKeyActionMapping[ f('up arrow') ] = 'moveForward';
+>     this._keyCodeToKeyActionMapping[ f('down arrow') ] = 'moveBackward';
+>     this._keyCodeToKeyActionMapping[ f('right arrow') ] = 'moveRight';
+>     this._keyCodeToKeyActionMapping[ f('left arrow') ] = 'moveLeft';
+>     this._keyCodeToKeyActionMapping[ f('w') ] = 'moveForward';
+>     this._keyCodeToKeyActionMapping[ f('s') ] = 'moveBackward';
+>     this._keyCodeToKeyActionMapping[ f('d') ] = 'moveRight';
+>     this._keyCodeToKeyActionMapping[ f('a') ] = 'moveLeft';
+>     this._keyCodeToKeyActionMapping[ f('enter') ] = 'attack';
+>     this._keyCodeToKeyActionMapping[ f('spacebar') ] = 'jump';
 * Low level:
    * gameControls.raw.keys[some_js_keycode], etc.
 > Directional controls are numbers; if a player is pushing left, then gameControls.moveLeft will be 1 and gameControls.moveRight will be -1.
