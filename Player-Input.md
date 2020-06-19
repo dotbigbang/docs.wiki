@@ -23,6 +23,13 @@ function tick(deltaTime, unused1, unused2, unused3, gameControls) {
 ```
 **Detecting pressed / released events:**
 ```javascript
+function tick(deltaTime, unused1, unused2, unused3, gameControls) {
+	if (gameControls.attack || Boolean(gameControls.raw.mouse.buttons & 1)) { 
+           //Do stuff
+        }
+}
+```
+```javascript
 var state = (gameControls.raw.keys[16] || gameControls.raw.keys[81]);
 var pressed = state && !(this._previous_state);
 this._previous_state = state;
