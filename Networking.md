@@ -24,7 +24,7 @@ function onMessage( type, data ) {
 }
 ```
 
-### Example: Syncing A Property (Server-Authoritative)
+### Example: Syncing A Property (Owner-Authoritative)
 More commonly, you will have a change allowed only on the owner. The owner of an entity is either the server peer, for entities in the game from the start, or the peer who spawned the entity in other cases. So, for example, a peer always owns their own player entity. So here’s the same example, with checks for ownership:
 ```javascript
 function change_property( new_value ) {
