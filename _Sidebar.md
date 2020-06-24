@@ -19,6 +19,8 @@
 * [Invisible Object](https://github.com/dotbigbang/docs/wiki/Making-an-Object-Invisible)
 * [Animate on Collision](https://github.com/dotbigbang/docs/wiki/Animate-on-Collision)
 * [P2P Net Receiver](https://github.com/dotbigbang/docs/wiki/P2P-Receiver)
+## User Scripts
+* [DBB Animation Manager](https://github.com/dotbigbang/docs/wiki/dbb_character_animation)
 ## External Links
 * [ThreeJS Docs](https://threejs.org/docs/)
 * [DBB JSDoc](https://docs.dotbigbang.com/)
