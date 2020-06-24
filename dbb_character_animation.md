@@ -1,3 +1,5 @@
+### Script Author: **meheleventyone**
+
 `dbb_character_animation` acts as a skeletal animation manager for other scripts.
 Some scripts that use it are:  `dbb_character_movement` or `br_CharacterMovement` or `AnimationTriggerZone_engine_v5`
 
