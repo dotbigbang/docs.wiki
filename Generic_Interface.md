@@ -13,7 +13,7 @@ function start() {
 
     this._isInit = false;
     this.init = () => {
-
+       this._isInit = true;
     }
 }
 
